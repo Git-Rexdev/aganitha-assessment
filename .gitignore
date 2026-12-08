@@ -1,0 +1,26 @@
+# Local assistant notes
+CLAUDE.md
+
+# Dependencies
+node_modules/
+
+# Next.js / build output
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Env files (secrets)
+.env
+.env*.local
+.env.production
+
+# Vercel
+.vercel
+
+# Logs / OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.taste-skill/
